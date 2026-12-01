@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question
+    url: https://github.com/BridgeSystems/Bridgemate-Data-Connector-Scoring-Program-Client/discussions/categories/q-a
+    about: Questions about the Data Connector, the protocol or any of the client libraries go to Discussions, one place for all programming languages.
+  - name: Frequently asked questions
+    url: https://github.com/BridgeSystems/Bridgemate-Data-Connector-Scoring-Program-Client/blob/master/Documentation/MD/FAQ.md
+    about: Connecting, requests that are rejected, polling, settings that do not arrive.
+  - name: Developer's guide
+    url: https://github.com/BridgeSystems/Bridgemate-Data-Connector-Scoring-Program-Client/blob/master/Documentation/MD/index.md
+    about: The protocol, the Data Transfer Objects and the procedures, for every programming language.

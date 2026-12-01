@@ -1,0 +1,56 @@
+name: Report a defect
+description: Something in this client library, or in the Data Connector, does not do what the developer's guide says.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Not sure whether it is a defect? Ask in [Discussions](https://github.com/BridgeSystems/Bridgemate-Data-Connector-Scoring-Program-Client/discussions/categories/q-a) first.
+
+        **Never post a licence key.** Replace it by `xxx` in everything you paste.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest sequence of calls or requests that shows the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: messages
+    attributes:
+      label: Request and response
+      description: The JSON that was sent and the JSON that came back. The getting-started samples print both. Remove the licence key.
+      render: json
+  - type: input
+    id: library-version
+    attributes:
+      label: Version of the client library
+      placeholder: "e.g. 1.2.1"
+    validations:
+      required: true
+  - type: input
+    id: connector-version
+    attributes:
+      label: Data Connector version
+      description: Open http://localhost:5079/ in a browser on the BCS computer; the page shows the version.
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Transport
+      options:
+        - Http, scoring program and BCS on the same computer
+        - Http, scoring program on another computer
+        - Named pipes
+  - type: input
+    id: environment
+    attributes:
+      label: Runtime and operating system
+      placeholder: "e.g. Java 21 on Windows 11"
